@@ -1,0 +1,12 @@
+word1
+explanation1
+word2
+explanation2
+word3
+explanation3
+word4
+explanation4
+word5
+explanation5
+word6
+explanation6

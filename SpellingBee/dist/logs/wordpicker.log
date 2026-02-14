@@ -1,0 +1,247 @@
+2026-02-03 15:30:59.422 - INFO - WordPicker - 日志系统初始化完成
+2026-02-03 15:30:59.422 - INFO - WordPicker - 日志文件路径: logs\wordpicker.log
+2026-02-03 15:30:59.482 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 15:30:59.482 - INFO - WordPicker - WordPicker程序初始化完成
+2026-02-03 15:30:59.488 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 15:30:59.490 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 15:31:01.966 - INFO - WordPicker - 文件选择已取消
+2026-02-03 15:31:16.571 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 15:31:19.194 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/8A.txt]
+2026-02-03 15:31:19.215 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/8A.txt, raw_word_count=261]
+2026-02-03 15:31:19.216 - INFO - WordPicker - 单词列表处理完成 [file_name=8A.txt, final_word_count=261]
+2026-02-03 15:31:19.216 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=261]
+2026-02-03 15:31:19.216 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=burn, original_index=176]
+2026-02-03 15:31:19.216 - INFO - WordPicker - 单词抽取完成 [word=burn, remaining_words=260]
+2026-02-03 15:32:14.242 - INFO - WordPicker - 日志系统初始化完成
+2026-02-03 15:32:14.242 - INFO - WordPicker - 日志文件路径: logs\wordpicker.log
+2026-02-03 15:32:14.247 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 15:32:14.247 - INFO - WordPicker - WordPicker程序初始化完成
+2026-02-03 15:32:14.253 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 15:32:14.254 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 15:32:16.353 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/8A.txt]
+2026-02-03 15:32:16.354 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/8A.txt, raw_word_count=261]
+2026-02-03 15:32:16.355 - INFO - WordPicker - 单词列表处理完成 [file_name=8A.txt, final_word_count=261]
+2026-02-03 15:32:16.355 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=261]
+2026-02-03 15:32:16.355 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=treatment, original_index=10]
+2026-02-03 15:32:16.355 - INFO - WordPicker - 单词抽取完成 [word=treatment, remaining_words=260]
+2026-02-03 15:32:36.105 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 15:32:37.895 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/8A.txt]
+2026-02-03 15:32:37.896 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/8A.txt, raw_word_count=261]
+2026-02-03 15:32:37.897 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=process_word_list]
+2026-02-03 15:32:37.898 - INFO - WordPicker - 单词列表处理完成 [file_name=8A.txt, final_word_count=131]
+2026-02-03 15:32:37.898 - DEBUG - WordPicker - 调用插件on_file_loaded钩子 [plugin_name=word-explanation-conb, file_name=8A.txt, word_count=131]
+2026-02-03 15:32:37.898 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=131]
+2026-02-03 15:32:37.898 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 15:32:37.898 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=condition, original_index=158]
+2026-02-03 15:32:37.898 - INFO - WordPicker - 单词抽取完成 [word=condition, remaining_words=130]
+2026-02-03 15:32:37.899 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=condition, index=158]
+2026-02-03 15:32:37.899 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 15:35:22.754 - INFO - WordPicker - 日志系统初始化完成
+2026-02-03 15:35:22.755 - INFO - WordPicker - 日志文件路径: logs\wordpicker.log
+2026-02-03 15:35:22.774 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 15:35:22.774 - INFO - WordPicker - WordPicker程序初始化完成
+2026-02-03 15:35:22.785 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 15:35:22.790 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 15:35:25.217 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/example.txt]
+2026-02-03 15:35:25.231 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/example.txt, raw_word_count=12]
+2026-02-03 15:35:25.231 - INFO - WordPicker - 单词列表处理完成 [file_name=example.txt, final_word_count=12]
+2026-02-03 15:35:25.231 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=12]
+2026-02-03 15:35:25.231 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=explanation6, original_index=11]
+2026-02-03 15:35:25.231 - INFO - WordPicker - 单词抽取完成 [word=explanation6, remaining_words=11]
+2026-02-03 15:35:44.480 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 15:35:46.458 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/example.txt]
+2026-02-03 15:35:46.458 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/example.txt, raw_word_count=12]
+2026-02-03 15:35:46.458 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=process_word_list]
+2026-02-03 15:35:46.459 - INFO - WordPicker - 单词列表处理完成 [file_name=example.txt, final_word_count=6]
+2026-02-03 15:35:46.459 - DEBUG - WordPicker - 调用插件on_file_loaded钩子 [plugin_name=word-explanation-conb, file_name=example.txt, word_count=6]
+2026-02-03 15:35:46.459 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=6]
+2026-02-03 15:35:46.459 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 15:35:46.460 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word4, original_index=6]
+2026-02-03 15:35:46.460 - INFO - WordPicker - 单词抽取完成 [word=word4, remaining_words=5]
+2026-02-03 15:35:46.460 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word4, index=6]
+2026-02-03 15:35:46.460 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 15:35:49.675 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=5]
+2026-02-03 15:35:49.675 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 15:35:49.676 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word1, original_index=0]
+2026-02-03 15:35:49.676 - INFO - WordPicker - 单词抽取完成 [word=word1, remaining_words=4]
+2026-02-03 15:35:49.676 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word1, index=0]
+2026-02-03 15:35:49.676 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 15:35:51.488 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=4]
+2026-02-03 15:35:51.488 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 15:35:51.488 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word2, original_index=2]
+2026-02-03 15:35:51.488 - INFO - WordPicker - 单词抽取完成 [word=word2, remaining_words=3]
+2026-02-03 15:35:51.488 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word2, index=2]
+2026-02-03 15:35:51.489 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 15:35:58.259 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=3]
+2026-02-03 15:35:58.259 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 15:35:58.259 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word5, original_index=8]
+2026-02-03 15:35:58.259 - INFO - WordPicker - 单词抽取完成 [word=word5, remaining_words=2]
+2026-02-03 15:35:58.260 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word5, index=8]
+2026-02-03 15:35:58.260 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 15:35:58.988 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=2]
+2026-02-03 15:35:58.988 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 15:35:58.988 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word6, original_index=10]
+2026-02-03 15:35:58.988 - INFO - WordPicker - 单词抽取完成 [word=word6, remaining_words=1]
+2026-02-03 15:35:58.988 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word6, index=10]
+2026-02-03 15:35:58.989 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 15:36:01.717 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=1]
+2026-02-03 15:36:01.717 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 15:36:01.718 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word3, original_index=4]
+2026-02-03 15:36:01.718 - INFO - WordPicker - 单词抽取完成 [word=word3, remaining_words=0]
+2026-02-03 15:36:01.718 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word3, index=4]
+2026-02-03 15:36:01.718 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 15:36:02.322 - WARNING - WordPicker - 尝试从空列表中抽取单词
+2026-02-03 16:03:29.039 - INFO - WordPicker - 日志系统初始化完成
+2026-02-03 16:03:29.040 - INFO - WordPicker - 日志文件路径: logs\wordpicker.log
+2026-02-03 16:03:29.045 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 16:03:29.045 - INFO - WordPicker - WordPicker程序初始化完成
+2026-02-03 16:03:29.050 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 16:03:29.051 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 16:03:31.363 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/8A.txt]
+2026-02-03 16:03:31.365 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/8A.txt, raw_word_count=261]
+2026-02-03 16:03:31.365 - INFO - WordPicker - 单词列表处理完成 [file_name=8A.txt, final_word_count=261]
+2026-02-03 16:03:31.366 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=261]
+2026-02-03 16:03:31.366 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=condition, original_index=158]
+2026-02-03 16:03:31.366 - INFO - WordPicker - 单词抽取完成 [word=condition, remaining_words=260]
+2026-02-03 16:03:37.092 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=260]
+2026-02-03 16:03:37.092 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=meeting, original_index=192]
+2026-02-03 16:03:37.092 - INFO - WordPicker - 单词抽取完成 [word=meeting, remaining_words=259]
+2026-02-03 16:03:44.627 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=259]
+2026-02-03 16:03:44.628 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:03:44.628 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=None, original_index=-1]
+2026-02-03 16:03:44.628 - INFO - WordPicker - 单词抽取完成 [word=None, remaining_words=259]
+2026-02-03 16:03:44.628 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=None, index=-1]
+2026-02-03 16:03:54.707 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 16:03:57.218 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/example.txt]
+2026-02-03 16:03:57.219 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/example.txt, raw_word_count=12]
+2026-02-03 16:03:57.219 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=process_word_list]
+2026-02-03 16:03:57.219 - INFO - WordPicker - 单词列表处理完成 [file_name=example.txt, final_word_count=6]
+2026-02-03 16:03:57.219 - DEBUG - WordPicker - 调用插件on_file_loaded钩子 [plugin_name=word-explanation-conb, file_name=example.txt, word_count=6]
+2026-02-03 16:03:57.220 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=6]
+2026-02-03 16:03:57.220 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:03:57.220 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word5, original_index=8]
+2026-02-03 16:03:57.220 - INFO - WordPicker - 单词抽取完成 [word=word5, remaining_words=5]
+2026-02-03 16:03:57.220 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word5, index=8]
+2026-02-03 16:03:57.220 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:03:59.607 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=5]
+2026-02-03 16:03:59.607 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:03:59.607 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word1, original_index=0]
+2026-02-03 16:03:59.607 - INFO - WordPicker - 单词抽取完成 [word=word1, remaining_words=4]
+2026-02-03 16:03:59.608 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word1, index=0]
+2026-02-03 16:03:59.608 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:03:59.735 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=4]
+2026-02-03 16:03:59.736 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:03:59.736 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word6, original_index=10]
+2026-02-03 16:03:59.736 - INFO - WordPicker - 单词抽取完成 [word=word6, remaining_words=3]
+2026-02-03 16:03:59.736 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word6, index=10]
+2026-02-03 16:03:59.736 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:03:59.924 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=3]
+2026-02-03 16:03:59.924 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:03:59.924 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word3, original_index=4]
+2026-02-03 16:03:59.924 - INFO - WordPicker - 单词抽取完成 [word=word3, remaining_words=2]
+2026-02-03 16:03:59.924 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word3, index=4]
+2026-02-03 16:03:59.925 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:00.305 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=2]
+2026-02-03 16:04:00.305 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:04:00.306 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word4, original_index=6]
+2026-02-03 16:04:00.306 - INFO - WordPicker - 单词抽取完成 [word=word4, remaining_words=1]
+2026-02-03 16:04:00.306 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word4, index=6]
+2026-02-03 16:04:00.306 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:01.129 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=1]
+2026-02-03 16:04:01.129 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:04:01.129 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word2, original_index=2]
+2026-02-03 16:04:01.129 - INFO - WordPicker - 单词抽取完成 [word=word2, remaining_words=0]
+2026-02-03 16:04:01.130 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word2, index=2]
+2026-02-03 16:04:01.130 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:01.160 - WARNING - WordPicker - 尝试从空列表中抽取单词
+2026-02-03 16:04:23.660 - INFO - WordPicker - 执行enable命令 [plugin_name=word-explanation-conb]
+2026-02-03 16:04:23.660 - INFO - WordPicker - 插件启用成功 [plugin_name=word-explanation-conb]
+2026-02-03 16:04:25.759 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 16:04:27.598 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/example.txt]
+2026-02-03 16:04:27.599 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/example.txt, raw_word_count=12]
+2026-02-03 16:04:27.599 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=process_word_list]
+2026-02-03 16:04:27.601 - INFO - WordPicker - 单词列表处理完成 [file_name=example.txt, final_word_count=6]
+2026-02-03 16:04:27.601 - DEBUG - WordPicker - 调用插件on_file_loaded钩子 [plugin_name=word-explanation-conb, file_name=example.txt, word_count=6]
+2026-02-03 16:04:27.601 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=6]
+2026-02-03 16:04:27.601 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:04:27.602 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word3, original_index=4]
+2026-02-03 16:04:27.602 - INFO - WordPicker - 单词抽取完成 [word=word3, remaining_words=5]
+2026-02-03 16:04:27.602 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word3, index=4]
+2026-02-03 16:04:27.602 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:29.295 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=5]
+2026-02-03 16:04:29.295 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:04:29.296 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word6, original_index=10]
+2026-02-03 16:04:29.296 - INFO - WordPicker - 单词抽取完成 [word=word6, remaining_words=4]
+2026-02-03 16:04:29.296 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word6, index=10]
+2026-02-03 16:04:29.296 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:30.120 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=4]
+2026-02-03 16:04:30.120 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:04:30.121 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word2, original_index=2]
+2026-02-03 16:04:30.121 - INFO - WordPicker - 单词抽取完成 [word=word2, remaining_words=3]
+2026-02-03 16:04:30.121 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word2, index=2]
+2026-02-03 16:04:30.121 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:30.182 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=3]
+2026-02-03 16:04:30.182 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:04:30.182 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word5, original_index=8]
+2026-02-03 16:04:30.182 - INFO - WordPicker - 单词抽取完成 [word=word5, remaining_words=2]
+2026-02-03 16:04:30.182 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word5, index=8]
+2026-02-03 16:04:30.182 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:30.214 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=2]
+2026-02-03 16:04:30.215 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:04:30.215 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word4, original_index=6]
+2026-02-03 16:04:30.215 - INFO - WordPicker - 单词抽取完成 [word=word4, remaining_words=1]
+2026-02-03 16:04:30.215 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word4, index=6]
+2026-02-03 16:04:30.215 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:30.278 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=1]
+2026-02-03 16:04:30.278 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=pick_word_logic]
+2026-02-03 16:04:30.278 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word1, original_index=0]
+2026-02-03 16:04:30.278 - INFO - WordPicker - 单词抽取完成 [word=word1, remaining_words=0]
+2026-02-03 16:04:30.278 - DEBUG - WordPicker - 调用插件on_word_picked钩子 [plugin_name=word-explanation-conb, word=word1, index=0]
+2026-02-03 16:04:30.279 - DEBUG - WordPicker - 插件接管逻辑 [plugin_name=word-explanation-conb, method_name=display_word]
+2026-02-03 16:04:30.309 - WARNING - WordPicker - 尝试从空列表中抽取单词
+2026-02-03 16:04:52.387 - INFO - WordPicker - 日志系统初始化完成
+2026-02-03 16:04:52.387 - INFO - WordPicker - 日志文件路径: logs\wordpicker.log
+2026-02-03 16:04:52.401 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 16:04:52.401 - INFO - WordPicker - WordPicker程序初始化完成
+2026-02-03 16:04:52.412 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 16:04:52.415 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 16:04:54.946 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/example.txt]
+2026-02-03 16:04:54.946 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/example.txt, raw_word_count=12]
+2026-02-03 16:04:54.946 - INFO - WordPicker - 单词列表处理完成 [file_name=example.txt, final_word_count=12]
+2026-02-03 16:04:54.946 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=12]
+2026-02-03 16:04:54.947 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=explanation1, original_index=1]
+2026-02-03 16:04:54.947 - INFO - WordPicker - 单词抽取完成 [word=explanation1, remaining_words=11]
+2026-02-03 16:05:00.974 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=11]
+2026-02-03 16:05:00.974 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word2, original_index=1]
+2026-02-03 16:05:00.974 - INFO - WordPicker - 单词抽取完成 [word=word2, remaining_words=10]
+2026-02-03 16:05:05.645 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=10]
+2026-02-03 16:05:05.646 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=explanation4, original_index=5]
+2026-02-03 16:05:05.646 - INFO - WordPicker - 单词抽取完成 [word=explanation4, remaining_words=9]
+2026-02-03 16:05:09.085 - WARNING - WordPicker - enable命令缺少参数
+2026-02-03 16:05:09.085 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=9]
+2026-02-03 16:05:09.085 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=explanation3, original_index=3]
+2026-02-03 16:05:09.085 - INFO - WordPicker - 单词抽取完成 [word=explanation3, remaining_words=8]
+2026-02-03 16:05:16.952 - INFO - WordPicker - 日志系统初始化完成
+2026-02-03 16:05:16.953 - INFO - WordPicker - 日志文件路径: logs\wordpicker.log
+2026-02-03 16:05:16.965 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 16:05:16.965 - INFO - WordPicker - WordPicker程序初始化完成
+2026-02-03 16:05:16.978 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 16:05:16.979 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 16:05:19.862 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/example.txt]
+2026-02-03 16:05:19.863 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/example.txt, raw_word_count=12]
+2026-02-03 16:05:19.863 - INFO - WordPicker - 单词列表处理完成 [file_name=example.txt, final_word_count=12]
+2026-02-03 16:05:19.863 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=12]
+2026-02-03 16:05:19.863 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word3, original_index=4]
+2026-02-03 16:05:19.863 - INFO - WordPicker - 单词抽取完成 [word=word3, remaining_words=11]
+2026-02-03 16:06:00.874 - INFO - WordPicker - 日志系统初始化完成
+2026-02-03 16:06:00.874 - INFO - WordPicker - 日志文件路径: logs\wordpicker.log
+2026-02-03 16:06:00.879 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 16:06:00.879 - INFO - WordPicker - WordPicker程序初始化完成
+2026-02-03 16:06:00.882 - INFO - WordPicker - 已加载 2 个默认插件
+2026-02-03 16:06:00.883 - INFO - WordPicker - 开始加载单词文件
+2026-02-03 16:06:03.999 - DEBUG - WordPicker - 读取文件内容 [file_path=E:/SpellingBee/WordList/example.txt]
+2026-02-03 16:06:03.999 - INFO - WordPicker - 文件读取成功 [file_path=E:/SpellingBee/WordList/example.txt, raw_word_count=12]
+2026-02-03 16:06:03.999 - INFO - WordPicker - 单词列表处理完成 [file_name=example.txt, final_word_count=12]
+2026-02-03 16:06:04.000 - DEBUG - WordPicker - 开始抽取单词 [remaining_words=12]
+2026-02-03 16:06:04.000 - DEBUG - WordPicker - 插件接管单词抽取逻辑 [word=word6, original_index=10]
+2026-02-03 16:06:04.000 - INFO - WordPicker - 单词抽取完成 [word=word6, remaining_words=11]
